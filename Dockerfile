@@ -21,4 +21,4 @@ RUN ./mvnw clean package -DskipTests
 
 # Comando para iniciar a aplicação Quarkus
 # Executa o JAR gerado dentro da pasta target/quarkus-app
-CMD ["sh", "-c", "java -jar target/aluno-quarkus-dev.jar"]
+CMD ["sh", "-c", "java -jar target/quarkus-app/quarkus-run.jar"]
