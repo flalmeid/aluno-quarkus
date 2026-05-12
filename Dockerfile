@@ -6,7 +6,7 @@ FROM eclipse-temurin:21-jdk-alpine
 WORKDIR /app
 
 # Copia TODOS os arquivos do projeto para dentro do container
-COPY .. ./
+COPY . .
 
 # Dá permissão de execução ao Maven Wrapper
 RUN chmod +x mvnw
